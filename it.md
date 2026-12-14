@@ -12,7 +12,7 @@ PandoPM is a project tracker for the Mac, distributed only through the Mac App S
 
 PandoPM keeps every project as plain Markdown files in a folder the user picks on the Mac's own disk. The app has **no network access**: the sandbox gives it no network entitlement, so macOS blocks any connection it might try. It has no account, no server, no analytics, no crash-reporting SDK and no built-in AI. Anything that leaves the Mac goes through another app the user already uses, and the user always takes the last step:
 - an email draft opens in the user's mail app;
-- a feedback form opens in the user's browser;
+- a feedback report opens as an email in the user's mail app (**new in 1.1**) or as a form in the user's browser;
 - the OneDrive app uploads the backup copy;
 - **New in 1.1:** an AI app the user paired (such as the company Claude app) can read the projects the user shares through a helper inside PandoPM, on the Mac itself, with no network connection. It is off on company Macs until you allow it.
 
@@ -50,7 +50,7 @@ You deploy a configuration profile with Jamf or another MDM, using the preferenc
 2. **Corporate projects stay on corporate Macs.** A project created in corporate mode won't open in personal mode.
 3. **Email outside the company is masked.** If any recipient is outside `CompanyEmailDomain`, the draft masks card numbers (16 digits), Social Security numbers (9) and account numbers (4 to 10), keeping only the last two digits. Your own rules are applied too. Dates, times and phone numbers are left alone. In personal mode every email is masked.
 4. **Backups go only where you say.** PandoPM writes a copy of each project into the OneDrive folder from the profile and does nothing else. The OneDrive app, which you already manage, uploads it. The git history is not copied.
-5. **Feedback carries no content.** Report a Problem fills in a GitHub form with only the app version, the macOS version, the kind of Mac and the mode. Anything the user types is masked, and email addresses, home folder paths and the company name are removed. The user sees the exact text first and submits it themselves in the browser. You can turn feedback off with `FeedbackEnabled`.
+5. **Feedback carries no content.** Report a Problem fills in a report with only the app version, the macOS version, the kind of Mac and the mode. **New in 1.1:** the user can send it as an email to pandopm@outlook.com from their own mail app, or, as in 1.0, open it as a GitHub form in the browser. Anything the user types is masked, and email addresses, home folder paths and the company name are removed. The user sees the exact text first and sends it themselves, with Send in the mail app or Submit on GitHub. You can turn feedback off with `FeedbackEnabled`.
 6. **Nothing changes without the user.** Updates pasted in from meeting notes show as "Reported done" until the user approves them. Every change is logged with who made it and why, and (new in 1.1) which AI app wrote it.
 7. **New in 1.1: the AI connector is local, narrow and yours to allow.** See [the AI connector in detail](#the-ai-connector-in-detail) below. In short: off until `ConnectorAccess` allows it; no network entitlement in the app or the helper; only projects the user shares; read only unless you set `read-and-propose`, and even then proposals wait for the user; a pairing code plus a code-signature check against `ApprovedAIApps`; a local log of every read and proposal.
 
