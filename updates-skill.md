@@ -22,4 +22,4 @@ PandoPM never talks to your AI assistant. It reads only what you paste, and repo
 
 Use the AI assistant your company approves, signed in with your work account, and follow your company's rules for AI tools. Many companies ask IT to approve any new skill first.
 
-© Jonathan Long. All rights reserved. You may download, install and use this skill with PandoPM.
+© The Rhizome Fold LLC. All rights reserved. You may download, install and use this skill with PandoPM.

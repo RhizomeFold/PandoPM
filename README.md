@@ -11,4 +11,4 @@ Join the public beta on TestFlight: **https://testflight.apple.com/join/QR3Sj36r
 
 This repository holds only these pages. It contains no app code.
 
-© Jonathan Long. All rights reserved.
+© The Rhizome Fold LLC. All rights reserved.
