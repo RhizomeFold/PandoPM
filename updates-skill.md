@@ -8,7 +8,7 @@ PandoPM Updates is a free skill for your AI assistant. Give it a meeting transcr
 
 PandoPM never talks to your AI assistant. It reads only what you paste, and reported completions wait for your approval.
 
-[Download PandoPM Updates (version 1.0.0)](skills/pandopm-updates.zip) · [Read the skill](https://github.com/jlong741/PandoPM/blob/main/skills/pandopm-updates/SKILL.md)
+[Download PandoPM Updates (version 1.0.0)](skills/pandopm-updates.zip) · [Read the skill](https://github.com/RhizomeFold/PandoPM/blob/main/skills/pandopm-updates/SKILL.md)
 
 ## Install it
 
