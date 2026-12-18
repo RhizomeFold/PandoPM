@@ -32,7 +32,7 @@ PandoPM keeps every project as plain Markdown files in a folder the user picks o
 
 ## Company settings, from your MDM only
 
-You deploy a configuration profile with Jamf or another MDM. Put the same keys in two preference domains: `com.jlong741.PandoPM`, which the app reads, and `com.jlong741.PandoPM.Connector`, which the AI connector helper reads. macOS lets a Mac App Store app, and a helper inside it, read only the managed preferences of its own bundle ID. PandoPM reads **only forced values**, so a user can't change a company setting with `defaults write`.
+You deploy a configuration profile with Jamf or another MDM. Put the same keys in two preference domains: `com.jlong741.PandoPM`, which the app reads, and `com.jlong741.PandoPM.Connector`, which the AI connector helper reads. macOS lets a Mac App Store app, and a helper inside it, read only the managed preferences of its own bundle ID. Give each domain its own preferences payload (in Jamf Pro, one Application & Custom Settings entry per domain): when one payload lists both domains, macOS applies only one of them. PandoPM reads **only forced values**, so a user can't change a company setting with `defaults write`.
 
 **Changed in 1.2: the preference domains.** Earlier versions of this page named the domain `com.jlong741.PandoPM.managed`. A Mac App Store build can't read that domain, so a profile that used only it had no effect: PandoPM behaved as if there were no profile. Copy its keys into the two domains above. PandoPM 1.2 still reads `com.jlong741.PandoPM.managed` after its own domain, but on its own it won't take effect.
 
