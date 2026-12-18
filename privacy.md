@@ -30,6 +30,7 @@ PandoPM does not collect any information about you. Your projects stay on your M
 - **Feedback.** Help > Report a Problem and Help > Suggest an Idea open a filled-in GitHub form in your web browser. Pando adds only its version, the macOS version, the kind of Mac and the mode, never document content. In anything you type, it masks account, card and Social Security numbers and removes email addresses, home folder paths and your company's name, then shows you the exact text. Crash reports from macOS stay on your Mac until you choose to report one. Nothing is sent until you press Submit on GitHub. Your company can turn this off.
 - **Printing and copying.** A report you print or copy goes wherever you send it.
 - **Calendar files.** A calendar file you export goes to the place you save it.
+- **AI connector (version 1.1 and later).** If you turn it on, an AI app you pair with PandoPM, such as Claude, can read the projects you choose to share and propose updates. It runs on your Mac with no network connection from PandoPM. What the AI app then does with what it reads is covered by that app's own terms and your company's policies.
 
 ## Keeping and deleting what you send
 
