@@ -43,7 +43,7 @@ You deploy a configuration profile with Jamf or another MDM. Put the same keys i
 | Key | If you set it | If you leave it out (safe default) |
 |---|---|---|
 | `CompanyEmailDomain` | An email goes unmasked only if every recipient is at exactly this domain (subdomains count as outside). Projects created while it is set open only on Macs whose profile sets a company domain. | Every email is masked. |
-| `MaskingRules` | Extra masking rules, on every masked email and on feedback text. **New in 1.2:** they run after the card and Social Security rules and before the general rule for long numbers, so their matches keep your rule's name. | Only the built-in rules. |
+| `MaskingRules` | Extra masking rules, on every masked email and on feedback text. **New in 1.2:** they run after the card and Social Security rules and before the general rule for any run of 4 or more digits, so their matches keep your rule's name. | Only the built-in rules. |
 | `OneDriveBackupFolder` | PandoPM writes a backup copy of each project to this OneDrive folder. | No backup copies. |
 | `FeedbackEnabled` | `false` hides Report a Problem, Suggest an Idea and the after-crash prompt, and stops keeping crash reports at once. | Feedback on. |
 | `ConnectorAccess` | **New in 1.1.** `off`, `read-only` or `read-and-propose`: the most an AI app may do through the connector. The user can choose less, never more. An unreadable value counts as `off`. | The user decides; the connector starts off. **Changed in 1.2:** in 1.1 a company Mac with no `ConnectorAccess` kept the connector off. Set `off` to keep it off. |
