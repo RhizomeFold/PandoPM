@@ -14,7 +14,7 @@ PandoPM is a project tracker for the Mac, distributed only through the Mac App S
 
 PandoPM keeps every project as plain Markdown files in a folder the user picks on the Mac's own disk. The app has **no network access**: the sandbox gives it no network entitlement, so macOS blocks any connection it might try. It has no account, no server, no analytics, no crash-reporting SDK and no built-in AI. Anything that leaves the Mac goes through another app the user already uses, and the user always takes the last step:
 - an email draft opens in the user's mail app;
-- a feedback report opens as an email in the user's mail app, or as a form in their browser;
+- a feedback form opens in the user's browser;
 - the OneDrive app uploads the backup copy.
 
 ## Permissions (App Sandbox entitlements)
@@ -46,7 +46,7 @@ You deploy a configuration profile with Jamf or another MDM, using the preferenc
 2. **Corporate projects stay on corporate Macs.** A project created in corporate mode won't open in personal mode.
 3. **Email outside the company is masked.** If any recipient is outside `CompanyEmailDomain`, the draft masks card numbers (16 digits), Social Security numbers (9) and account numbers (4 to 10), keeping only the last two digits. Your own rules are applied too. Dates, times and phone numbers are left alone. In personal mode every email is masked.
 4. **Backups go only where you say.** PandoPM writes a copy of each project into the OneDrive folder from the profile and does nothing else. The OneDrive app, which you already manage, uploads it. The git history is not copied.
-5. **Feedback carries no content.** Report a Problem fills in an email to pandopm@outlook.com (or a GitHub form) with only the app version, the macOS version, the kind of Mac and the mode. Anything the user types is masked, and email addresses, home folder paths and the company name are removed. The user sees the exact text first and sends it themselves from their mail app or browser; PandoPM sends nothing. You can turn feedback off with `FeedbackEnabled`.
+5. **Feedback carries no content.** Report a Problem fills in a GitHub form with only the app version, the macOS version, the kind of Mac and the mode. Anything the user types is masked, and email addresses, home folder paths and the company name are removed. The user sees the exact text first and submits it themselves in the browser. You can turn feedback off with `FeedbackEnabled`.
 6. **Nothing changes without the user.** Updates pasted in from meeting notes show as "Reported done" until the user approves them. Every change is logged with who made it and why.
 
 ## Installing through Jamf Self Service+
