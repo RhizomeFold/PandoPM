@@ -2,7 +2,7 @@
 
 Privacy policy and support information for PandoPM, a private, offline project manager for Mac.
 
-The site is at **https://jlong741.github.io/PandoPM/**.
+The site is at **https://rhizomefold.github.io/PandoPM/**.
 
 Join the public beta on TestFlight: **https://testflight.apple.com/join/QR3Sj36r** (macOS 14 or later, with Apple's TestFlight app).
 
@@ -11,4 +11,4 @@ Join the public beta on TestFlight: **https://testflight.apple.com/join/QR3Sj36r
 
 This repository holds only these pages. It contains no app code.
 
-© Jonathan Long. All rights reserved.
+© The Rhizome Fold LLC. All rights reserved.
