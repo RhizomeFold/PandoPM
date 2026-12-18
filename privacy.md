@@ -4,7 +4,7 @@ title: PandoPM privacy policy
 
 # Privacy policy
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-12-18*
 
 PandoPM is a Mac app made by Jonathan Long. This policy explains what happens to your information when you use it.
 
@@ -26,8 +26,9 @@ PandoPM does not collect any information about you. Your projects stay on your M
 
 ## When you share something yourself
 
-- **Email.** When you choose to email a status report, PandoPM opens a draft in your own mail app. You decide whether to send it, and your mail app sends it. PandoPM never sends mail itself. If any recipient is outside your company, account, card and Social Security numbers are masked in the draft first.
-- **Feedback.** Help > Report a Problem and Help > Suggest an Idea open a filled-in GitHub form in your web browser. Pando adds only its version, the macOS version, the kind of Mac and the mode, never document content. In anything you type, it masks account, card and Social Security numbers and removes email addresses, home folder paths and your company's name, then shows you the exact text. Crash reports from macOS stay on your Mac until you choose to report one. Nothing is sent until you press Submit on GitHub. Your company can turn this off.
+- **Email.** When you choose to email a status report, PandoPM opens a draft in your own mail app. You decide whether to send it, and your mail app sends it. PandoPM never sends mail itself. Unless every recipient is at your company's email domain, PandoPM masks card, Social Security and account numbers in the draft first, keeping only the last two digits, and you see the result before you send. Dates, times and phone numbers stay as written. Without a company email domain from your company's IT team, every draft is masked, and masking can't be turned off.
+- **Feedback.** Help > Report a Problem and Help > Suggest an Idea open a filled-in email in your mail app, or a filled-in GitHub form in your web browser. Pando adds only its version, the macOS version, the kind of Mac and whether your company's IT team set any PandoPM settings, never document content. In anything you type, it masks account, card and Social Security numbers and removes email addresses, home folder paths and your company's name, then shows you the exact text. Crash reports from macOS stay on your Mac until you choose to report one. Nothing is sent until you press Send in your mail app or Submit on GitHub. Your company can turn this off.
+- **AI connector.** If you turn it on, an AI app on your Mac that you pair with a one-time code, such as the Claude app, can read copies of the projects you choose to share and propose updates that wait for your review. It talks to PandoPM on your Mac, with no network connection, and every read and proposal is logged on your Mac. Your company can limit it or turn it off, and can name the only AI apps allowed: then PandoPM checks the calling app's code signature and refuses an app it can't identify. The pairing file PandoPM makes for the Claude app is deleted when you unpair, turn the connector off or quit PandoPM. What the AI app does with what it reads is covered by that app's own terms.
 - **Printing and copying.** A report you print or copy goes wherever you send it.
 - **Calendar files.** A calendar file you export goes to the place you save it.
 
@@ -39,7 +40,7 @@ PandoPM does not collect any information about you. Your projects stay on your M
 
 ## On a company Mac
 
-Your company can install a configuration profile that sets your company's email domain, adds its own masking rules and chooses a OneDrive folder for backups. With a backup folder set, PandoPM writes a copy of each project into that folder on your Mac. The OneDrive app, which your company manages, uploads it. PandoPM itself still sends nothing over the network. Your company's own policies cover what happens in its OneDrive.
+Your company can install a configuration profile that sets your company's email domain, adds its own masking rules, chooses a OneDrive folder for backups, and limits the AI connector (below). Each setting works on its own, and anything your company leaves out keeps its safe default. With a backup folder set, PandoPM writes a copy of each project into that folder on your Mac. The OneDrive app, which your company manages, uploads it. PandoPM itself still sends nothing over the network. Your company's own policies cover what happens in its OneDrive.
 
 ## Apple
 
