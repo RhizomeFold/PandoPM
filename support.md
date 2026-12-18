@@ -34,6 +34,9 @@ Up to 100 projects, each with up to 10,000 documents.
 **How do I turn a meeting into updates?**
 Ask your AI assistant for "PandoPM updates" with the [PandoPM Updates skill](updates-skill.html), copy what it writes and choose File > Paste Updates….
 
+**Does Ask PandoPM send my projects anywhere?**
+No. Ask PandoPM (version 1.2 and later) uses Apple's on-device model, which runs on your Mac, and PandoPM has no network access. It never uses Apple's cloud servers. Suggested changes wait for you in the review inbox. It needs a Mac with Apple silicon, macOS 26 or later and Apple Intelligence turned on. The [privacy policy](privacy.html) explains more.
+
 ## For IT departments
 
 PandoPM reads company settings only from a configuration profile you install with your device management tool, such as Jamf. The [security summary for IT](it.html) describes each protection and setting. For a sample profile, email [pandopm@outlook.com](mailto:pandopm@outlook.com).

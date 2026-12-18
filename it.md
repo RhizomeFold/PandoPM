@@ -12,7 +12,7 @@ PandoPM is a project tracker for the Mac, distributed only through the Mac App S
 
 ## In one paragraph
 
-PandoPM keeps every project as plain Markdown files in a folder the user picks on the Mac's own disk. The app has **no network access**: the sandbox gives it no network entitlement, so macOS blocks any connection it might try. It has no account, no server, no analytics, no crash-reporting SDK and no built-in AI. Anything that leaves the Mac goes through another app the user already uses, and the user always takes the last step:
+PandoPM keeps every project as plain Markdown files in a folder the user picks on the Mac's own disk. The app has **no network access**: the sandbox gives it no network entitlement, so macOS blocks any connection it might try. It has no account, no server, no analytics, no crash-reporting SDK and no AI model of its own (from version 1.2 it can use Apple's on-device model, see below). Anything that leaves the Mac goes through another app the user already uses, and the user always takes the last step:
 - an email draft opens in the user's mail app;
 - a feedback form opens in the user's browser;
 - the OneDrive app uploads the backup copy.
@@ -39,6 +39,7 @@ You deploy a configuration profile with Jamf or another MDM, using the preferenc
 | `OneDriveBackupFolder` | The OneDrive folder PandoPM writes a backup copy to. |
 | `FeedbackEnabled` | `false` hides Report a Problem, Suggest an Idea and the after-crash prompt. |
 | `ApprovedDestinations` | Reserved for 1.1. Version 1.0 connects to nothing. |
+| `AskPandoPM` | Version 1.2 and later. `false` hides the Ask PandoPM panel, which answers with Apple's on-device model. On when missing. |
 
 ## What protects company data
 
@@ -49,13 +50,25 @@ You deploy a configuration profile with Jamf or another MDM, using the preferenc
 5. **Feedback carries no content.** Report a Problem fills in a GitHub form with only the app version, the macOS version, the kind of Mac and the mode. Anything the user types is masked, and email addresses, home folder paths and the company name are removed. The user sees the exact text first and submits it themselves in the browser. You can turn feedback off with `FeedbackEnabled`.
 6. **Nothing changes without the user.** Updates pasted in from meeting notes show as "Reported done" until the user approves them. Every change is logged with who made it and why.
 
+## Ask PandoPM and Apple's on-device model (version 1.2 and later)
+
+From version 1.2, PandoPM can answer questions about the open project with **Apple's on-device model** (Apple's Foundation Models framework, part of Apple Intelligence in macOS). PandoPM still has no AI model of its own, no network entitlement and no third-party AI code.
+
+- **On the Mac only.** PandoPM calls only the on-device model. It never uses Private Cloud Compute, Apple's server models, other online models or the new Siri. Apple: on-device models "run entirely on device so that a task can be completed without data leaving your device" ([Apple Intelligence & Privacy](https://www.apple.com/legal/privacy/data/en/intelligence-engine/); [Apple Intelligence and privacy on Mac](https://support.apple.com/guide/mac-help/apple-intelligence-and-privacy-mchlfc0d4779/mac)).
+- **No new permission.** Using the on-device model adds no entitlement. The list above is unchanged.
+- **Narrow access.** The model reads project items only through tools inside PandoPM that read the open project. It can't open files, reach other apps or use the network.
+- **Nothing changes without the user.** Each answer links to the items it used and is labelled "Apple Intelligence". Suggested changes go to the review inbox and wait for the user, like pasted updates.
+- **Not used for training.** Apple says it does not use people's private personal data or interactions to train its foundation models, unless the user opts in to help improve them ([Apple Machine Learning Research](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)).
+- **Where it appears.** Only on Macs with Apple silicon, macOS 26 or later and Apple Intelligence turned on. Elsewhere it is hidden.
+- **Your switch.** It starts on. Set `AskPandoPM` to `false` in the configuration profile to hide it and lock it off.
+
 ## Installing through Jamf Self Service+
 
 PandoPM is a free Mac App Store app with no installer, helper tool or separate download. To offer it in Self Service: get free licenses in Apple Business Manager (Apps and Books), add it in Jamf Pro as a Mac App Store app, set it to **Make Available in Self Service**, and scope the configuration profile to the same computers so it opens in corporate mode on first launch.
 
 ## Working with the company AI apps
 
-PandoPM has no AI of its own and, in version 1.0, no connection to any AI app. The user asks an AI assistant you approve, such as Claude, Microsoft 365 Copilot or ChatGPT, for "PandoPM updates" and pastes the text into PandoPM. The optional [PandoPM Updates skill](updates-skill.html) holds the instructions for that; it only writes text and makes no connections. A local connector for the Claude app is planned for a later version and will stay off on company Macs until you allow it in the configuration profile.
+PandoPM has no AI model of its own and, in version 1.0, no connection to any AI app. (From version 1.2 it can use Apple's on-device model, described above.) The user asks an AI assistant you approve, such as Claude, Microsoft 365 Copilot or ChatGPT, for "PandoPM updates" and pastes the text into PandoPM. The optional [PandoPM Updates skill](updates-skill.html) holds the instructions for that; it only writes text and makes no connections. A local connector for the Claude app is planned for a later version and will stay off on company Macs until you allow it in the configuration profile.
 
 ## Sample configuration profile
 
