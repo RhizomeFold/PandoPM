@@ -25,4 +25,4 @@ The tasks checked are: opening a project and moving between its views, finding a
 
 If a feature on this page doesn't work for you, please tell me. Choose Help > Report a Problem in PandoPM, or email [pandopm@outlook.com](mailto:pandopm@outlook.com). See [Support](support.html) for more.
 
-© Jonathan Long. All rights reserved.
+© The Rhizome Fold LLC. All rights reserved.

@@ -4,7 +4,7 @@ title: PandoPM security summary for IT
 
 # PandoPM: security summary for IT
 
-*Version 1.0. Updated 2026-12-01. Prepared by Jonathan Long, the developer.*
+*Version 1.0. Updated 2026-12-01. Prepared by The Rhizome Fold, the developer.*
 
 PandoPM is a project tracker for the Mac, distributed only through the Mac App Store. This page explains what it can and cannot do with company data.
 
@@ -61,4 +61,4 @@ Email [pandopm@outlook.com](mailto:pandopm@outlook.com) for a sample configurati
 
 ## Contact
 
-Jonathan Long, [pandopm@outlook.com](mailto:pandopm@outlook.com)
+The Rhizome Fold, [pandopm@outlook.com](mailto:pandopm@outlook.com)
