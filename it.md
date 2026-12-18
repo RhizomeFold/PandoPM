@@ -4,7 +4,7 @@ title: PandoPM security summary for IT
 
 # PandoPM: security summary for IT
 
-*Version 1.0. Updated 2026-12-18. Prepared by Jonathan Long, the developer.*
+*Version 1.0. Updated 2026-12-18. Prepared by The Rhizome Fold, the developer.*
 
 > **Correction, 2026-12-18.** PandoPM 1.0 doesn't read managed settings from `com.jlong741.PandoPM.managed`, the domain this page named. A Mac App Store app can read managed settings only under its own bundle ID, so 1.0 ignores the configuration profile and runs with its built-in safe defaults: every email is masked, feedback is on, and no backup copy is written. PandoPM 1.1 fixes this. It reads `com.jlong741.PandoPM` (the app) and `com.jlong741.PandoPM.Connector` (its AI connector helper). Put the same keys in both, with one settings payload per domain; in Jamf Pro, that's one Application & Custom Settings entry per domain. A profile set up that way can be deployed now and takes effect when the Mac updates to 1.1.
 
@@ -63,4 +63,4 @@ Email [pandopm@outlook.com](mailto:pandopm@outlook.com) for a sample configurati
 
 ## Contact
 
-Jonathan Long, [pandopm@outlook.com](mailto:pandopm@outlook.com)
+The Rhizome Fold, [pandopm@outlook.com](mailto:pandopm@outlook.com)
