@@ -15,4 +15,4 @@ PandoPM is in public beta. [Join the beta on TestFlight](https://testflight.appl
 - [PandoPM Updates skill for your AI assistant](updates-skill.html)
 - [Security summary for IT](it.html)
 
-© Jonathan Long. All rights reserved.
+© The Rhizome Fold LLC. All rights reserved.
