@@ -4,9 +4,9 @@ title: PandoPM privacy policy
 
 # Privacy policy
 
-*Last updated: 2026-11-28*
+*Last updated: 2026-12-18*
 
-PandoPM is a Mac app made by Jonathan Long. This policy explains what happens to your information when you use it.
+PandoPM is a Mac app made by The Rhizome Fold LLC. This policy explains what happens to your information when you use it.
 
 ## The short version
 
