@@ -1,7 +1,7 @@
 ---
 name: pandopm-updates
 description: Turns meeting transcripts, recaps and emails into a block of PandoPM updates (done reports, questions, decisions, action items) to paste into PandoPM. Use when the user asks for "Pando updates" or "PandoPM updates".
-license: Free to install and use with PandoPM. © Jonathan Long. All rights reserved.
+license: Free to install and use with PandoPM. © The Rhizome Fold LLC. All rights reserved.
 metadata:
   version: "1.0.0"
 ---
