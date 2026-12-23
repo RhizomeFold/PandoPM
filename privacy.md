@@ -27,7 +27,7 @@ PandoPM does not collect any information about you. Your projects stay on your M
 ## When you share something yourself
 
 - **Email.** When you choose to email a status report, PandoPM opens a draft in your own mail app. You decide whether to send it, and your mail app sends it. PandoPM never sends mail itself. If any recipient is outside your company, account, card and Social Security numbers are masked in the draft first.
-- **Feedback.** Help > Report a Problem and Help > Suggest an Idea open a filled-in GitHub form in your web browser. Pando adds only its version, the macOS version, the kind of Mac and the mode, never document content. In anything you type, it masks account, card and Social Security numbers and removes email addresses, home folder paths and your company's name, then shows you the exact text. Crash reports from macOS stay on your Mac until you choose to report one. Nothing is sent until you press Submit on GitHub. Your company can turn this off.
+- **Feedback.** Help > Report a Problem and Help > Suggest an Idea let you send a report by email from your own mail app, or open a filled-in GitHub form in your web browser. Pando adds only its version, the macOS version, the kind of Mac and the mode, never document content. In anything you type, it masks account, card and Social Security numbers and removes email addresses, home folder paths and your company's name, then shows you the exact text. Crash reports from macOS stay on your Mac until you choose to report one. Nothing is sent until you press Send in your mail app or Submit on GitHub. Your company can turn this off.
 - **Printing and copying.** A report you print or copy goes wherever you send it.
 - **Calendar files.** A calendar file you export goes to the place you save it.
 - **AI connector (version 1.1 and later).** If you turn it on, an AI app you pair with PandoPM, such as Claude, can read the projects you choose to share and propose updates. It runs on your Mac with no network connection from PandoPM. What the AI app then does with what it reads is covered by that app's own terms and your company's policies.
@@ -35,7 +35,7 @@ PandoPM does not collect any information about you. Your projects stay on your M
 ## Keeping and deleting what you send
 
 - **Your projects** are files on your Mac. To delete them, delete the folder. PandoPM keeps no other copy.
-- **Feedback you submit** becomes an issue on GitHub that only the developer can see. GitHub's own privacy statement covers it. It is kept until the report is dealt with. To have your report deleted, email [pandopm@outlook.com](mailto:pandopm@outlook.com) and it will be removed.
+- **Feedback you send** by email arrives in the support mailbox, pandopm@outlook.com, which only the developer reads; Microsoft's privacy statement covers that mailbox. Feedback submitted on GitHub becomes an issue that only the developer can see, and GitHub's own privacy statement covers it. Either way it is kept until the report is dealt with. To have your report deleted, email [pandopm@outlook.com](mailto:pandopm@outlook.com) and it will be removed.
 - **Email you send** is kept by you and the people you send it to, under your mail provider's terms.
 
 ## On a company Mac
