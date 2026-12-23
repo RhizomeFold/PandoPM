@@ -31,6 +31,9 @@ PandoPM does not collect any information about you. Your projects stay on your M
 - **Printing and copying.** A report you print or copy goes wherever you send it.
 - **Calendar files.** A calendar file you export goes to the place you save it.
 - **AI connector (version 1.1 and later).** If you turn it on, an AI app you pair with PandoPM, such as Claude, can read the projects you choose to share and propose updates. It runs on your Mac with no network connection from PandoPM. What the AI app then does with what it reads is covered by that app's own terms and your company's policies.
+- **Sources from your AI app (version 1.1 and later).** With the connector on, your AI app can also hand PandoPM the text of an email, meeting notes, a recap, a chat or a document that it read with its own access. PandoPM saves it as a note in the project, with a link back to the original that it never opens. PandoPM does not sign in to or connect to your mail, calendar or meeting services. Each project's watch rules, which tell the AI app where to look, are read by that AI app.
+- **Sharing from other apps (version 1.1 and later).** When you choose PandoPM in another app's Share menu, the text, link or file you shared is saved in the project you pick, on your Mac. A link is kept as text; PandoPM never loads the page.
+- **Item links (version 1.1 and later).** A link you copy to an item holds two short codes and no title, text or name. It only works on a Mac that has the project.
 
 ## Keeping and deleting what you send
 
