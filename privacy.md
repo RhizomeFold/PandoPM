@@ -27,9 +27,13 @@ PandoPM does not collect any information about you. Your projects stay on your M
 ## When you share something yourself
 
 - **Email.** When you choose to email a status report, PandoPM opens a draft in your own mail app. You decide whether to send it, and your mail app sends it. PandoPM never sends mail itself. If any recipient is outside your company, account, card and Social Security numbers are masked in the draft first.
-- **Feedback.** Help > Report a Problem and Help > Suggest an Idea open a filled-in GitHub form in your web browser. Pando adds only its version, the macOS version, the kind of Mac and the mode, never document content. In anything you type, it masks account, card and Social Security numbers and removes email addresses, home folder paths and your company's name, then shows you the exact text. Crash reports from macOS stay on your Mac until you choose to report one. Nothing is sent until you press Submit on GitHub. Your company can turn this off.
+- **Feedback.** Help > Report a Problem and Help > Suggest an Idea let you send a report by email from your own mail app, or open a filled-in GitHub form in your web browser. Pando adds only its version, the macOS version, the kind of Mac and the mode, never document content. In anything you type, it masks account, card and Social Security numbers and removes email addresses, home folder paths and your company's name, then shows you the exact text. Crash reports from macOS stay on your Mac until you choose to report one. Nothing is sent until you press Send in your mail app or Submit on GitHub. Your company can turn this off.
 - **Printing and copying.** A report you print or copy goes wherever you send it.
 - **Calendar files.** A calendar file you export goes to the place you save it.
+- **AI connector (version 1.1 and later).** If you turn it on, an AI app you pair with PandoPM, such as Claude, can read the projects you choose to share and propose updates. It runs on your Mac with no network connection from PandoPM. What the AI app then does with what it reads is covered by that app's own terms and your company's policies.
+- **Sources from your AI app (version 1.1 and later).** With the connector on, your AI app can also hand PandoPM the text of an email, meeting notes, a recap, a chat or a document that it read with its own access. PandoPM saves it as a note in the project, with a link back to the original that it never opens. PandoPM does not sign in to or connect to your mail, calendar or meeting services. Each project's watch rules, which tell the AI app where to look, are read by that AI app.
+- **Sharing from other apps (version 1.1 and later).** When you choose PandoPM in another app's Share menu, the text, link or file you shared is saved in the project you pick, on your Mac. A link is kept as text; PandoPM never loads the page.
+- **Item links (version 1.1 and later).** A link you copy to an item holds two short codes and no title, text or name. It only works on a Mac that has the project.
 
 ## Ask PandoPM and Apple Intelligence (version 1.2 and later)
 
@@ -50,7 +54,7 @@ Ask PandoPM is a panel that answers questions about the open project and drafts 
 ## Keeping and deleting what you send
 
 - **Your projects** are files on your Mac. To delete them, delete the folder. PandoPM keeps no other copy.
-- **Feedback you submit** becomes an issue on GitHub that only the developer can see. GitHub's own privacy statement covers it. It is kept until the report is dealt with. To have your report deleted, email [pandopm@outlook.com](mailto:pandopm@outlook.com) and it will be removed.
+- **Feedback you send** by email arrives in the support mailbox, pandopm@outlook.com, which only the developer reads; Microsoft's privacy statement covers that mailbox. Feedback submitted on GitHub becomes an issue that only the developer can see, and GitHub's own privacy statement covers it. Either way it is kept until the report is dealt with. To have your report deleted, email [pandopm@outlook.com](mailto:pandopm@outlook.com) and it will be removed.
 - **Email you send** is kept by you and the people you send it to, under your mail provider's terms.
 
 ## On a company Mac
