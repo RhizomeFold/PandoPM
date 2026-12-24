@@ -23,6 +23,6 @@ The tasks checked are: opening a project and moving between its views, finding a
 
 ## Something not working?
 
-If a feature on this page doesn't work for you, please tell me. Choose Help > Report a Problem in PandoPM, or email [pandopm@outlook.com](mailto:pandopm@outlook.com). See [Support](support.html) for more.
+If a feature on this page doesn't work for you, please tell me. Choose Help > Report a Problem in PandoPM, or email [support@pandopm.app](mailto:support@pandopm.app). See [Support](support.html) for more.
 
 © The Rhizome Fold LLC. All rights reserved.
