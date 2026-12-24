@@ -34,7 +34,7 @@
 			<integer>1</integer>
 			<key>PayloadContent</key>
 			<dict>
-				<!-- The PandoPM app reads this domain, its own bundle ID. (Corrected 2026-12-18: earlier packets named com.jlong741.PandoPM.managed, which the App Store app cannot read.) -->
+				<!-- The PandoPM app reads this domain, its own bundle ID. -->
 				<key>com.jlong741.PandoPM</key>
 				<dict>
 					<key>Forced</key>
