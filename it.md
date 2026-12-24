@@ -162,6 +162,6 @@ Everything on this page as files, for an approval file or a ticket: [PandoPM IT 
 
 ## Contact
 
-The Rhizome Fold, [pandopm@outlook.com](mailto:pandopm@outlook.com)
+The Rhizome Fold, [support@pandopm.app](mailto:support@pandopm.app)
 
 © The Rhizome Fold LLC. All rights reserved.

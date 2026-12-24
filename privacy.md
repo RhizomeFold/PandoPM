@@ -4,7 +4,7 @@ title: PandoPM privacy policy
 
 # Privacy policy
 
-*Last updated: 2026-12-18*
+*Last updated: 2026-12-24*
 
 PandoPM is a Mac app made by The Rhizome Fold LLC. This policy explains what happens to your information when you use it.
 
@@ -38,7 +38,7 @@ PandoPM does not collect any information about you. Your projects stay on your M
 ## Keeping and deleting what you send
 
 - **Your projects** are files on your Mac. To delete them, delete the folder. PandoPM keeps no other copy.
-- **Feedback you send** by email arrives in the support mailbox, pandopm@outlook.com, which only the developer reads; Microsoft's privacy statement covers that mailbox. Feedback submitted on GitHub becomes an issue that only the developer can see, and GitHub's own privacy statement covers it. Either way it is kept until the report is dealt with. To have your report deleted, email [pandopm@outlook.com](mailto:pandopm@outlook.com) and it will be removed.
+- **Feedback you send** by email arrives in the support mailbox, support@pandopm.app, which only the developer reads. Google Workspace hosts that mailbox, and Google's privacy policy covers it. PandoPM 1.1 addresses its feedback emails to the earlier support mailbox, pandopm@outlook.com, which only the developer reads too and which Microsoft's privacy statement covers. Feedback submitted on GitHub becomes an issue that only the developer can see, and GitHub's own privacy statement covers it. Either way it is kept until the report is dealt with. To have your report deleted, email [support@pandopm.app](mailto:support@pandopm.app) and it will be removed.
 - **Email you send** is kept by you and the people you send it to, under your mail provider's terms.
 
 ## On a company Mac
@@ -59,4 +59,4 @@ If this policy changes, the new version will be posted on this page with a new d
 
 ## Contact
 
-Questions about privacy: [pandopm@outlook.com](mailto:pandopm@outlook.com).
+Questions about privacy: [support@pandopm.app](mailto:support@pandopm.app).
