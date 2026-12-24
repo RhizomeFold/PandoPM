@@ -4,11 +4,9 @@ title: PandoPM security summary for IT
 
 # PandoPM: security summary for IT
 
-*Version 1.1. Prepared 2026-12-02, updated 2026-12-23, by The Rhizome Fold, the developer. Changes from 1.0 are marked **New in 1.1**. Version 1.1 follows 1.0 on the Mac App Store.*
+*Version 1.1. Prepared 2026-12-02, updated 2026-12-24, by The Rhizome Fold, the developer. Changes from 1.0 are marked **New in 1.1**. Version 1.1 follows 1.0 on the Mac App Store.*
 
-> **Correction, 2026-12-18: where the configuration profile goes.** Earlier versions of this page and of the IT packet told you to put PandoPM's settings in the preferences domain `com.jlong741.PandoPM.managed`. A test with a real profile on a Mac showed that the Mac App Store app can't read that domain: macOS lets a sandboxed app, and the sandboxed helper inside it, read managed preferences only under their own bundle IDs. Please put the same keys in two domains in one profile: `com.jlong741.PandoPM`, which the app reads, and `com.jlong741.PandoPM.Connector`, which the AI connector helper reads. The sample profile below now does.
->
-> **Which builds read it.** Version 1.0, as published, reads only the old domain, so it ignores every profile and behaves as if there were none (every email masked, feedback on, no backup, no corporate mode). Version 1.1 reads the new domains first and the old one after them; a signed 1.1 build was checked against a real profile on 2026-12-18. Until 1.1 is on the Mac, PandoPM 1.0 runs as if there were no profile. A profile in the new domains can be deployed now and takes effect when the Mac updates to 1.1.
+> **Configuration profiles need PandoPM 1.1 or later.** Version 1.0 ignores them and runs as if there were no profile. A profile can be deployed now and takes effect when the Mac updates to 1.1.
 
 PandoPM is a project tracker for the Mac, distributed only through the Mac App Store. This page explains what it can and cannot do with company data.
 
@@ -36,7 +34,7 @@ PandoPM keeps every project as plain Markdown files in a folder the user picks o
 
 ## Company settings, from your MDM only
 
-You deploy a configuration profile with Jamf or another MDM. Put the same keys in two preferences domains in one profile: `com.jlong741.PandoPM` for the app and `com.jlong741.PandoPM.Connector` for the AI connector helper (see the correction above). PandoPM reads **only forced values**, so a user can't change a company setting with `defaults write`. See the [sample profile](#sample-configuration-profile) and the table below.
+You deploy a configuration profile with Jamf or another MDM. Put the same keys in two preferences domains in one profile: `com.jlong741.PandoPM` for the app and `com.jlong741.PandoPM.Connector` for the AI connector helper. PandoPM reads **only forced values**, so a user can't change a company setting with `defaults write`. See the [sample profile](#sample-configuration-profile) and the table below.
 
 **One settings payload per domain.** Give each domain its own payload in the profile; in Jamf Pro, that is one Application & Custom Settings entry per domain. The sample profile does this. A real profile test showed that when one payload lists both domains, macOS applies only one of them.
 
@@ -64,7 +62,7 @@ You deploy a configuration profile with Jamf or another MDM. Put the same keys i
 
 ## Installing through Jamf Self Service+
 
-PandoPM is a free Mac App Store app with no installer or separate download; the 1.1 connector helper is inside the App Store app itself. To offer it in Self Service: get free licenses in Apple Business Manager (Apps and Books), add it in Jamf Pro as a Mac App Store app, set it to **Make Available in Self Service**, and scope the configuration profile to the same computers so it opens in corporate mode on first launch (once the Mac has a version that reads the new domains; see the correction above).
+PandoPM is a free Mac App Store app with no installer or separate download; the 1.1 connector helper is inside the App Store app itself. To offer it in Self Service: get free licenses in Apple Business Manager (Apps and Books), add it in Jamf Pro as a Mac App Store app, set it to **Make Available in Self Service**, and scope the configuration profile to the same computers so it opens in corporate mode on first launch (once the Mac has version 1.1 or later).
 
 ## Working with the company AI apps
 
