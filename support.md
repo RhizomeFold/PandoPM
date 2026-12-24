@@ -4,7 +4,7 @@ title: PandoPM support
 
 # Support
 
-In PandoPM, choose Help > Report a Problem or Help > Suggest an Idea. Pando fills in its version and Mac details and opens the form in your browser. You can also email [pandopm@outlook.com](mailto:pandopm@outlook.com). I review reports and suggestions on weekends and will usually reply by Sunday evening of the same week.
+In PandoPM, choose Help > Report a Problem or Help > Suggest an Idea. Pando fills in its version and Mac details, shows you the exact text, and opens it as an email in your mail app. You can also email [support@pandopm.app](mailto:support@pandopm.app). I review reports and suggestions on weekends and will usually reply by Sunday evening of the same week.
 
 **Please don't include project contents, account numbers or other personal information in your email.** A description of what you did and what happened is enough. A screenshot helps, but check what it shows first.
 
@@ -36,4 +36,4 @@ Ask your AI assistant for "PandoPM updates" with the [PandoPM Updates skill](upd
 
 ## For IT departments
 
-PandoPM reads company settings only from a configuration profile you install with your device management tool, such as Jamf. The [security summary for IT](it.html) describes each protection and setting. For a sample profile, email [pandopm@outlook.com](mailto:pandopm@outlook.com).
+PandoPM reads company settings only from a configuration profile you install with your device management tool, such as Jamf. The [security summary for IT](it.html) describes each protection and setting. For a sample profile, email [support@pandopm.app](mailto:support@pandopm.app).

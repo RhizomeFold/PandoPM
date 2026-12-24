@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>PayloadDisplayName</key>
+	<string>PandoPM settings</string>
+	<key>PayloadDescription</key>
+	<string>Sample company settings for PandoPM. Replace example.com, the example masking rule and the OneDrive folder with your own before you deploy it: the company email domain, extra masking rules, the OneDrive backup folder, the approved destinations and the AI connector. The same keys go in the app's domain and the AI connector's.</string>
+	<key>PayloadIdentifier</key>
+	<string>com.example.pandopm</string>
+	<key>PayloadOrganization</key>
+	<string>Example Company</string>
+	<key>PayloadScope</key>
+	<string>System</string>
+	<key>PayloadType</key>
+	<string>Configuration</string>
+	<key>PayloadUUID</key>
+	<string>3129F9CD-33A1-4F82-A993-D2C0E211E3BF</string>
+	<key>PayloadVersion</key>
+	<integer>1</integer>
+	<key>PayloadContent</key>
+	<array>
+		<!-- One settings payload per preferences domain: macOS applies only one domain from a payload that lists several. -->
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>PandoPM preferences</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.pandopm.preferences</string>
+			<key>PayloadType</key>
+			<string>com.apple.ManagedClient.preferences</string>
+			<key>PayloadUUID</key>
+			<string>AD7A0EB8-7F14-45C6-A0EA-DED5093F4653</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>PayloadContent</key>
+			<dict>
+				<!-- The PandoPM app reads this domain, its own bundle ID. -->
+				<key>com.jlong741.PandoPM</key>
+				<dict>
+					<key>Forced</key>
+					<array>
+						<dict>
+							<key>mcx_preference_settings</key>
+							<dict>
+								<key>CompanyEmailDomain</key>
+								<string>example.com</string>
+								<key>MaskingRules</key>
+								<array>
+									<dict>
+										<key>Name</key>
+										<string>Employee ID (example)</string>
+										<key>Regex</key>
+										<string>\bEMP\d{6}\b</string>
+									</dict>
+								</array>
+								<key>OneDriveBackupFolder</key>
+								<string>~/Library/CloudStorage/OneDrive-ExampleCompany/Pando Backups</string>
+								<key>ApprovedDestinations</key>
+								<array>
+									<string>Corporate OneDrive</string>
+									<string>Corporate Claude</string>
+								</array>
+								<key>FeedbackEnabled</key>
+								<true/>
+								<key>ConnectorAccess</key>
+								<string>read-only</string>
+								<key>ApprovedAIApps</key>
+								<array>
+									<dict>
+										<key>Name</key>
+										<string>Claude</string>
+										<key>BundleID</key>
+										<string>com.anthropic.claudefordesktop</string>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+					</array>
+				</dict>
+			</dict>
+		</dict>
+		<dict>
+			<key>PayloadDisplayName</key>
+			<string>PandoPM AI connector preferences</string>
+			<key>PayloadIdentifier</key>
+			<string>com.example.pandopm.connector-preferences</string>
+			<key>PayloadType</key>
+			<string>com.apple.ManagedClient.preferences</string>
+			<key>PayloadUUID</key>
+			<string>F641BABB-91DF-416B-846C-7194F2071025</string>
+			<key>PayloadVersion</key>
+			<integer>1</integer>
+			<key>PayloadContent</key>
+			<dict>
+				<!-- The AI connector helper inside PandoPM reads this domain, its own bundle ID. Every key here must match the app's domain exactly: if they differ, the connector refuses every request. -->
+				<key>com.jlong741.PandoPM.Connector</key>
+				<dict>
+					<key>Forced</key>
+					<array>
+						<dict>
+							<key>mcx_preference_settings</key>
+							<dict>
+								<key>CompanyEmailDomain</key>
+								<string>example.com</string>
+								<key>MaskingRules</key>
+								<array>
+									<dict>
+										<key>Name</key>
+										<string>Employee ID (example)</string>
+										<key>Regex</key>
+										<string>\bEMP\d{6}\b</string>
+									</dict>
+								</array>
+								<key>OneDriveBackupFolder</key>
+								<string>~/Library/CloudStorage/OneDrive-ExampleCompany/Pando Backups</string>
+								<key>ApprovedDestinations</key>
+								<array>
+									<string>Corporate OneDrive</string>
+									<string>Corporate Claude</string>
+								</array>
+								<key>FeedbackEnabled</key>
+								<true/>
+								<key>ConnectorAccess</key>
+								<string>read-only</string>
+								<key>ApprovedAIApps</key>
+								<array>
+									<dict>
+										<key>Name</key>
+										<string>Claude</string>
+										<key>BundleID</key>
+										<string>com.anthropic.claudefordesktop</string>
+									</dict>
+								</array>
+							</dict>
+						</dict>
+					</array>
+				</dict>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>
