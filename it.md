@@ -60,7 +60,7 @@ You deploy a configuration profile with Jamf or another MDM. Put the same keys i
 
    A recipient counts as inside only if the address is valid and has a single `@` followed by exactly your domain: subdomains, look-alikes and addresses such as `someone@example.com@yourdomain.org` count as outside, and mask the whole draft.
 4. **Backups go only where you say.** When the profile sets `OneDriveBackupFolder`, PandoPM writes a copy of each project there and does nothing else. The OneDrive app, which you already manage, uploads it. The git history is not copied.
-5. **Feedback carries no content.** Report a Problem fills in a report with only the app version, the macOS version, the kind of Mac and whether IT set any PandoPM settings (never which ones). **New in 1.1:** the user can send it as an email to pandopm@outlook.com from their own mail app, or, as in 1.0, open it as a GitHub form in the browser. Anything the user types is masked, and email addresses, home folder paths and the company name are removed. The user sees the exact text first and sends it themselves, with Send in the mail app or Submit on GitHub. You can turn feedback off with `FeedbackEnabled`.
+5. **Feedback carries no content.** Report a Problem fills in a report with only the app version, the macOS version, the kind of Mac and whether IT set any PandoPM settings (never which ones). **New in 1.1:** the user can send it as an email from their own mail app, to support@pandopm.app (1.1 addresses it to the earlier mailbox, pandopm@outlook.com), or, as in 1.0, open it as a GitHub form in the browser. Anything the user types is masked, and email addresses, home folder paths and the company name are removed. The user sees the exact text first and sends it themselves, with Send in the mail app or Submit on GitHub. You can turn feedback off with `FeedbackEnabled`.
 6. **Nothing changes without the user.** Updates pasted in from meeting notes show as "Reported done" until the user approves them. Every change is logged with who made it and why, and (new in 1.1) which AI app wrote it.
 7. **New in 1.1: the AI connector is local, narrow and yours to allow.** See [the AI connector in detail](#the-ai-connector-in-detail) below. In short: off until the user turns it on, and never past your `ConnectorAccess`; no network entitlement in the app or the helper; only projects the user shares; read only unless you set `read-and-propose`, and even then proposals wait for the user; a pairing code plus, when you list them, a code-signature check against `ApprovedAIApps`; a local log of every read and proposal.
 
@@ -153,8 +153,8 @@ Set `ConnectorAccess` to `off`. (Removing the key leaves the choice to the user,
 
 ## Sample configuration profile
 
-Email [pandopm@outlook.com](mailto:pandopm@outlook.com) for a sample configuration profile to edit and deploy.
+Email [support@pandopm.app](mailto:support@pandopm.app) for a sample configuration profile to edit and deploy.
 
 ## Contact
 
-The Rhizome Fold, [pandopm@outlook.com](mailto:pandopm@outlook.com)
+The Rhizome Fold, [support@pandopm.app](mailto:support@pandopm.app)
