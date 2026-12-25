@@ -35,6 +35,22 @@ PandoPM does not collect any information about you. Your projects stay on your M
 - **Sharing from other apps (version 1.1 and later).** When you choose PandoPM in another app's Share menu, the text, link or file you shared is saved in the project you pick, on your Mac. A link is kept as text; PandoPM never loads the page.
 - **Item links (version 1.1 and later).** A link you copy to an item holds two short codes and no title, text or name. It only works on a Mac that has the project.
 
+## Ask PandoPM and Apple Intelligence (version 1.2 and later)
+
+Ask PandoPM is a panel that answers questions about the open project and drafts agendas and summaries. It uses **Apple's on-device model**, the language model built into macOS as part of Apple Intelligence. PandoPM has no AI model of its own and sends nothing to any AI service.
+
+- **It runs on your Mac.** PandoPM uses only the on-device model. It never uses Apple's Private Cloud Compute servers, other online models or the new Siri. Apple says its on-device models "run entirely on device so that a task can be completed without data leaving your device" ([Apple Intelligence & Privacy](https://www.apple.com/legal/privacy/data/en/intelligence-engine/)).
+- **It reads only the open project.** The model can look at project items only through PandoPM, which reads the open project for it. No copy of your project is made for it.
+- **It changes nothing by itself.** Every answer lists the items it came from and is labelled "Apple Intelligence". A change it suggests waits in the review inbox until you approve it.
+- **Apple doesn't learn from it.** Apple says it does not use people's private personal data or interactions to train its models, unless you choose to help improve them in your Mac's settings ([Apple Machine Learning Research](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)).
+- **You can turn it off.** It appears only on a Mac with Apple silicon, macOS 26 or later and Apple Intelligence turned on. Turn it off in Settings > Privacy > Sharing with macOS, or turn off Apple Intelligence in System Settings. On a company Mac, your IT department can turn it off for you.
+
+### Why this is safe for your projects
+
+- PandoPM has no network access, so it can't send your project anywhere, and the on-device model is part of macOS on your own Mac.
+- Apple says Apple Intelligence "is designed to deliver personal intelligence without Apple collecting your personal data" ([Apple Intelligence & Privacy](https://www.apple.com/legal/privacy/data/en/intelligence-engine/)). Apple's privacy guide for the Mac says the same about on-device processing ([Apple Intelligence and privacy on Mac](https://support.apple.com/guide/mac-help/apple-intelligence-and-privacy-mchlfc0d4779/mac)).
+- The model only answers. It can't save, send or delete anything, and you approve every change it suggests.
+
 ## Keeping and deleting what you send
 
 - **Your projects** are files on your Mac. To delete them, delete the folder. PandoPM keeps no other copy.

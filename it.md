@@ -12,7 +12,7 @@ PandoPM is a project tracker for the Mac, distributed only through the Mac App S
 
 ## In one paragraph
 
-PandoPM keeps every project as plain Markdown files in a folder the user picks on the Mac's own disk. The app has **no network access**: the sandbox gives it no network entitlement, so macOS blocks any connection it might try. It has no account, no server, no analytics, no crash-reporting SDK and no built-in AI. Anything that leaves the Mac goes through another app the user already uses, and the user always takes the last step:
+PandoPM keeps every project as plain Markdown files in a folder the user picks on the Mac's own disk. The app has **no network access**: the sandbox gives it no network entitlement, so macOS blocks any connection it might try. It has no account, no server, no analytics, no crash-reporting SDK and no AI model of its own (from version 1.2 it can use Apple's on-device model, see below). Anything that leaves the Mac goes through another app the user already uses, and the user always takes the last step:
 - an email draft opens in the user's mail app;
 - a feedback report opens as an email in the user's mail app (**new in 1.1**) or as a form in the user's browser;
 - the OneDrive app uploads the backup copy;
@@ -49,6 +49,7 @@ You deploy a configuration profile with Jamf or another MDM. Put the same keys i
 | `ConnectorAccess` | **New in 1.1.** `off` (the default when missing), `read-only` or `read-and-propose`. The most an AI app may do through the connector on a company Mac. |
 | `ApprovedAIApps` | **New in 1.1.** The AI apps the connector answers on a company Mac: names, or dictionaries with `Name`, `BundleID` and optionally `TeamID`. With a `BundleID`, PandoPM checks the calling app's code signature and refuses a caller whose signature it can't read. |
 | `ApprovedDestinations` | Reserved. PandoPM syncs to no destination of its own. |
+| `AskPandoPM` | Version 1.2 and later. `false` hides the Ask PandoPM panel, which answers with Apple's on-device model. On when missing. |
 
 ## What protects company data
 
@@ -60,13 +61,25 @@ You deploy a configuration profile with Jamf or another MDM. Put the same keys i
 6. **Nothing changes without the user.** Updates pasted in from meeting notes show as "Reported done" until the user approves them. Every change is logged with who made it and why, and (new in 1.1) which AI app wrote it.
 7. **New in 1.1: the AI connector is local, narrow and yours to allow.** See [the AI connector in detail](#the-ai-connector-in-detail) below. In short: off until `ConnectorAccess` allows it; no network entitlement in the app or the helper; only projects the user shares; read only unless you set `read-and-propose`, and even then proposals wait for the user; a pairing code plus a code-signature check against `ApprovedAIApps`; a local log of every read and proposal.
 
+## Ask PandoPM and Apple's on-device model (version 1.2 and later)
+
+From version 1.2, PandoPM can answer questions about the open project with **Apple's on-device model** (Apple's Foundation Models framework, part of Apple Intelligence in macOS). PandoPM still has no AI model of its own, no network entitlement and no third-party AI code.
+
+- **On the Mac only.** PandoPM calls only the on-device model. It never uses Private Cloud Compute, Apple's server models, other online models or the new Siri. Apple: on-device models "run entirely on device so that a task can be completed without data leaving your device" ([Apple Intelligence & Privacy](https://www.apple.com/legal/privacy/data/en/intelligence-engine/); [Apple Intelligence and privacy on Mac](https://support.apple.com/guide/mac-help/apple-intelligence-and-privacy-mchlfc0d4779/mac)).
+- **No new permission.** Using the on-device model adds no entitlement. The list above is unchanged.
+- **Narrow access.** The model reads project items only through tools inside PandoPM that read the open project. It can't open files, reach other apps or use the network.
+- **Nothing changes without the user.** Each answer links to the items it used and is labelled "Apple Intelligence". Suggested changes go to the review inbox and wait for the user, like pasted updates.
+- **Not used for training.** Apple says it does not use people's private personal data or interactions to train its foundation models, unless the user opts in to help improve them ([Apple Machine Learning Research](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)).
+- **Where it appears.** Only on Macs with Apple silicon, macOS 26 or later and Apple Intelligence turned on. Elsewhere it is hidden.
+- **Your switch.** It starts on. Set `AskPandoPM` to `false` in the configuration profile to hide it and lock it off.
+
 ## Installing through Jamf Self Service+
 
 PandoPM is a free Mac App Store app with no installer or separate download; the 1.1 connector helper is inside the App Store app itself. To offer it in Self Service: get free licenses in Apple Business Manager (Apps and Books), add it in Jamf Pro as a Mac App Store app, set it to **Make Available in Self Service**, and scope the configuration profile to the same computers so it opens in corporate mode on first launch (once the Mac has version 1.1 or later).
 
 ## Working with the company AI apps
 
-PandoPM has no AI of its own. The user can still ask an AI app the company provides, such as Claude, Copilot or ChatGPT, for "PandoPM updates" and paste the text into PandoPM, choosing which app wrote it. An optional Claude skill, `pandopm-updates.zip`, holds the instructions for that; it only writes text and makes no connections.
+PandoPM has no AI model of its own. (From version 1.2 it can use Apple's on-device model, described above.) The user can still ask an AI app the company provides, such as Claude, Copilot or ChatGPT, for "PandoPM updates" and paste the text into PandoPM, choosing which app wrote it. An optional Claude skill, `pandopm-updates.zip`, holds the instructions for that; it only writes text and makes no connections.
 
 New in 1.1, the Claude app can instead connect to PandoPM directly through the local connector, once you allow it. The user sets it up with **Install in Claude**, which hands the Claude app a small extension file describing the connector and holding a one-time pairing code (no copy of the helper and no project data); the Claude app asks the user to confirm. It stays off until you set `ConnectorAccess`. Inside the app, a blocked user gets an "Ask IT to Approve" button that drafts an email to the IT help desk describing exactly this.
 
