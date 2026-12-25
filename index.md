@@ -12,6 +12,7 @@ PandoPM is in public beta. [Join the beta on TestFlight](https://testflight.appl
 
 - [Privacy policy](privacy.html)
 - [Support](support.html)
+- [Accessibility](accessibility.html)
 - [PandoPM Updates skill for your AI assistant](updates-skill.html)
 - [Security summary for IT](it.html)
 
