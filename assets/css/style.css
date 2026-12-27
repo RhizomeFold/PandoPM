@@ -278,22 +278,17 @@ body {
   pointer-events: none;
 }
 
-/* Outer canvas with subtle margin-only root filaments on wide screens */
+/* Outer canvas with subtle, uniformly distributed root connections */
 .page-shell {
   position: relative;
   flex: 1 0 auto;
   width: 100%;
   padding: 0 20px 56px;
   background-color: transparent;
-}
-
-@media (min-width: 1000px) {
-  .page-shell {
-    background-image: var(--margin-roots-image);
-    background-repeat: no-repeat;
-    background-position: center top;
-    background-size: 100% auto;
-  }
+  background-image: var(--margin-roots-image);
+  background-repeat: repeat-y;
+  background-position: center top;
+  background-size: 1600px 720px;
 }
 
 /* Solid Warm Paper reading sheet — zero pattern behind prose */
