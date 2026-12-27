@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title and page.title != site.title %}{{ page.title }} | {{ site.title }}{% elsif site.description %}{{ site.title }} | {{ site.description }}{% else %}{{ site.title }}{% endif %}</title>
+  {% if page.description or site.description %}
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  {% endif %}
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/app-icon.svg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="site-nav" aria-label="Primary">
+      <div class="site-nav-inner">
+        <a class="brand-link" href="{{ '/' | relative_url }}">
+          <img class="brand-mark" src="{{ '/assets/img/three-leaves.svg' | relative_url }}" width="24" height="24" alt="">
+          <span>PandoPM</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="{{ '/support.html' | relative_url }}">Support</a></li>
+          <li><a href="{{ '/privacy.html' | relative_url }}">Privacy</a></li>
+          <li><a href="{{ '/it.html' | relative_url }}">IT Security</a></li>
+          <li><a href="{{ '/updates-skill.html' | relative_url }}">AI Skill</a></li>
+          <li><a class="nav-cta" href="https://testflight.apple.com/join/QR3Sj36r">Join beta</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="header-canopy" role="presentation" aria-hidden="true"></div>
+  </header>
+
+  <div class="page-shell">
+    <main id="content" class="reading-sheet markdown-body">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <p>© The Rhizome Fold LLC. All rights reserved.</p>
+      <p>
+        <a href="{{ '/privacy.html' | relative_url }}">Privacy policy</a>
+        ·
+        <a href="{{ '/support.html' | relative_url }}">Support</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
