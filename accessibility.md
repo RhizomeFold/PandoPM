@@ -2,7 +2,7 @@
 title: PandoPM accessibility
 ---
 
-<!-- BEGIN generated accessibility sha256=51b2839758dcd6b3bbb4ca1495b11ac08f345957429f61884e4b59ad883d5ed9 (made from PandoPM's accessibility text; do not edit by hand) -->
+<!-- BEGIN generated accessibility sha256=ed97fd19a70443ef7338eaafe6dd96c006bda590d1def9959631d2750f3d5780 (made from PandoPM's accessibility text; do not edit by hand) -->
 # Accessibility in PandoPM
 
 _Updated 2026-12-28 for PandoPM 1.2._
@@ -29,15 +29,19 @@ We check every feature by hand before each release, and we say PandoPM supports 
 
 ## Roadmap
 
+PandoPM 1.2 is our major accessibility release, planned for February 2027. It is the first version we build and check against all nine accessibility features, and it adds Help \> Accessibility, where you can read this text in PandoPM.
+
+What this guide says about each feature describes PandoPM 1.2. Until 1.2 is out, the version in the App Store may not do all of it yet. We will mark a feature supported only when our hand check of 1.2 passes.
+
 ### Version 1.2
 
-- [VoiceOver](#voiceOver): Built, being checked for version 1.2
-- [Voice Control](#voiceControl): Built, being checked for version 1.2
-- [Larger Text](#largerText): Built, being checked for version 1.2
-- [Dark Interface](#darkInterface): Built, being checked for version 1.2
-- [Differentiate Without Color Alone](#differentiateWithoutColor): Built, being checked for version 1.2
-- [Sufficient Contrast](#sufficientContrast): Built, being checked for version 1.2
-- [Reduced Motion](#reducedMotion): Built, being checked for version 1.2
+- [VoiceOver](#voiceOver): Coming in version 1.2, being checked now
+- [Voice Control](#voiceControl): Coming in version 1.2, being checked now
+- [Larger Text](#largerText): Coming in version 1.2, being checked now
+- [Dark Interface](#darkInterface): Coming in version 1.2, being checked now
+- [Differentiate Without Color Alone](#differentiateWithoutColor): Coming in version 1.2, being checked now
+- [Sufficient Contrast](#sufficientContrast): Coming in version 1.2, being checked now
+- [Reduced Motion](#reducedMotion): Coming in version 1.2, being checked now
 
 ## Tell us what doesn't work
 
@@ -52,7 +56,7 @@ Apple's App Store shows which of these nine features an app supports. Apple expl
 ### VoiceOver
 {: #voiceOver}
 
-**Built, being checked for version 1.2.** The Mac's screen reader reads what's on screen aloud, so you can use PandoPM without seeing it.
+**Coming in version 1.2, being checked now.** The Mac's screen reader reads what's on screen aloud, so you can use PandoPM without seeing it.
 
 **In PandoPM**
 
@@ -67,7 +71,7 @@ Apple's App Store shows which of these nine features an app supports. Apple expl
 ### Voice Control
 {: #voiceControl}
 
-**Built, being checked for version 1.2.** Voice Control lets you use your Mac by speaking commands.
+**Coming in version 1.2, being checked now.** Voice Control lets you use your Mac by speaking commands.
 
 **In PandoPM**
 
@@ -82,7 +86,7 @@ Apple's App Store shows which of these nine features an app supports. Apple expl
 ### Larger Text
 {: #largerText}
 
-**Built, being checked for version 1.2.** Larger text makes words easier to read.
+**Coming in version 1.2, being checked now.** Larger text makes words easier to read.
 
 **In PandoPM**
 
@@ -97,7 +101,7 @@ Apple's App Store shows which of these nine features an app supports. Apple expl
 ### Dark Interface
 {: #darkInterface}
 
-**Built, being checked for version 1.2.** A dark look is easier on the eyes for many people, especially in low light.
+**Coming in version 1.2, being checked now.** A dark look is easier on the eyes for many people, especially in low light.
 
 **In PandoPM**
 
@@ -112,7 +116,7 @@ Apple's App Store shows which of these nine features an app supports. Apple expl
 ### Differentiate Without Color Alone
 {: #differentiateWithoutColor}
 
-**Built, being checked for version 1.2.** Information is never shown by color alone, so it's clear to people who see color differently.
+**Coming in version 1.2, being checked now.** Information is never shown by color alone, so it's clear to people who see color differently.
 
 **In PandoPM**
 
@@ -126,7 +130,7 @@ Apple's App Store shows which of these nine features an app supports. Apple expl
 ### Sufficient Contrast
 {: #sufficientContrast}
 
-**Built, being checked for version 1.2.** Text and controls stand out clearly from what's behind them.
+**Coming in version 1.2, being checked now.** Text and controls stand out clearly from what's behind them.
 
 **In PandoPM**
 
@@ -142,7 +146,7 @@ Apple's App Store shows which of these nine features an app supports. Apple expl
 ### Reduced Motion
 {: #reducedMotion}
 
-**Built, being checked for version 1.2.** Less movement on screen, for people who feel dizzy or distracted by animation.
+**Coming in version 1.2, being checked now.** Less movement on screen, for people who feel dizzy or distracted by animation.
 
 **In PandoPM**
 
