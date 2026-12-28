@@ -23,6 +23,7 @@ title: PandoPM
   <ul class="resource-list">
     <li><a href="privacy.html">Privacy policy</a></li>
     <li><a href="support.html">Support</a></li>
+    <li><a href="accessibility.html">Accessibility</a></li>
     <li><a href="updates-skill.html">PandoPM Updates skill for your AI assistant</a></li>
     <li><a href="it.html">Security summary for IT</a></li>
   </ul>

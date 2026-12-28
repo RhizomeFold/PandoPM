@@ -1,0 +1,22 @@
+name: Check generated pages
+
+# accessibility.md is made from PandoPM's accessibility text (Help > Accessibility in the app) by a workflow in the
+# app's repository. This fails if the generated part was edited by hand here, so the page and the app never drift.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: The accessibility page matches what was generated
+        run: node .github/scripts/check-generated.mjs accessibility.md
