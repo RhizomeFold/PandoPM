@@ -2,7 +2,7 @@
 title: PandoPM accessibility
 ---
 
-<!-- BEGIN generated accessibility sha256=48fbc66cfd1cb237fc3a1a65732afa793c6a31a559f99c9ceb05e20035b11605 (made from PandoPM's accessibility text; do not edit by hand) -->
+<!-- BEGIN generated accessibility sha256=74567f121677d7bddaaea79f80c5b5313559cad59cd488112c5d12bc1d05c9c2 (made from PandoPM's accessibility text; do not edit by hand) -->
 # Accessibility in PandoPM
 
 _Updated 2026-12-28 for PandoPM 1.2._
@@ -42,6 +42,8 @@ What this guide says about each feature describes PandoPM 1.2. Until 1.2 is out,
 - [Differentiate Without Color Alone](#differentiateWithoutColor): Coming in version 1.2, being checked now
 - [Sufficient Contrast](#sufficientContrast): Coming in version 1.2, being checked now
 - [Reduced Motion](#reducedMotion): Coming in version 1.2, being checked now
+- [Full Keyboard Access](#fullKeyboardAccess): Coming in version 1.2, being checked now
+- [Keyboard Shortcuts](#keyboardShortcuts): Coming in version 1.2, being checked now
 
 ## Tell us what doesn't work
 
@@ -49,7 +51,7 @@ If an accessibility feature doesn't work in PandoPM, or works in a way that coul
 
 In PandoPM, choose Help \> Report a Problem or Help \> Suggest an Idea, or email [support@pandopm.app](mailto:support@pandopm.app).
 
-## The nine accessibility features
+## Primary Accessibility Features
 
 Apple's App Store shows which of these nine features an app supports. Apple explains what each one means for an app: [Overview of Accessibility Nutrition Labels](https://developer.apple.com/help/app-store-connect/manage-app-accessibility/overview-of-accessibility-nutrition-labels/).
 
@@ -184,4 +186,39 @@ Apple's App Store shows which of these nine features an app supports. Apple expl
 **Turn it on:** Choose System Settings \> Accessibility \> Audio Descriptions.
 
 **Learn more from Apple:** [Change Audio Descriptions settings on Mac](https://support.apple.com/guide/mac-help/change-audio-descriptions-settings-mchl2a14f1c5/mac) · [What Audio Descriptions support means for an app](https://developer.apple.com/help/app-store-connect/manage-app-accessibility/audio-descriptions-evaluation-criteria/)
+
+## Additional Accessibility Features
+
+### Full Keyboard Access
+{: #fullKeyboardAccess}
+
+**Coming in version 1.2, being checked now.** Move to and use every control with the keyboard alone, without a mouse or trackpad.
+
+**In PandoPM**
+
+- In the toolbar, the arrow keys move between New Item, each view name and the icon buttons, and Space presses the one that is outlined.
+- Every field you can change in the inspector can be reached with Tab.
+- In each of the five views, the arrow keys move from item to item, and Home and End go to the first and last item.
+- PandoPM uses none of the keys Full Keyboard Access needs, so they always do what macOS says they do.
+
+**Turn it on:** Choose System Settings \> Accessibility \> Keyboard, then turn on Full Keyboard Access.
+
+**Learn more from Apple:** [Navigate your Mac using Full Keyboard Access](https://support.apple.com/guide/mac-help/use-full-keyboard-access-mchlc06d1059/mac)
+
+### Keyboard Shortcuts
+{: #keyboardShortcuts}
+
+**Coming in version 1.2, being checked now.** Press a key combination to choose a command without opening a menu.
+
+**In PandoPM**
+
+- Every command in PandoPM's menus has its own shortcut, shown beside it in the menu.
+- No shortcut uses a key that macOS keeps for Full Keyboard Access, VoiceOver or editing text.
+- Command-1 to Command-5 open the Agenda, Outline, Board, Activity and Timeline.
+- Option-Command-F puts the cursor in the sidebar's Filter field.
+- The shortcuts for Delete and Remove from PandoPM do nothing while the cursor is in a text field, so a stray key can't delete your work.
+
+**Turn it on:** Shortcuts work without any setting. To change one, choose System Settings \> Keyboard \> Keyboard Shortcuts \> App Shortcuts.
+
+**Learn more from Apple:** [Mac keyboard shortcuts](https://support.apple.com/en-us/102650) · [Create keyboard shortcuts for apps on Mac](https://support.apple.com/guide/mac-help/create-keyboard-shortcuts-for-apps-mchlp2271/mac)
 <!-- END generated accessibility -->
