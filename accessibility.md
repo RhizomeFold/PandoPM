@@ -2,7 +2,7 @@
 title: PandoPM accessibility
 ---
 
-<!-- BEGIN generated accessibility sha256=0ade8ed8561bcf55ffa126897c6fb4601caf83843c3103d799b5ee62a2355d52 (made from PandoPM's accessibility text; do not edit by hand) -->
+<!-- BEGIN generated accessibility sha256=d28ed9d1b523ae67020e7550a5adf5f89836867e49f8c7fb400ca30b4bd14086 (made from PandoPM's accessibility text; do not edit by hand) -->
 # Accessibility in PandoPM
 
 _Updated 2026-12-28 for PandoPM 1.2._
@@ -91,8 +91,8 @@ Apple's App Store shows which of these nine features an app supports. Apple expl
 **In PandoPM**
 
 - PandoPM has five text sizes. The largest is twice the default size.
-- The text, buttons, pop-up menus, date fields and switches in every view and in the details panel grow with the size you choose.
-- The toolbar, the sidebar, menus once they open, and dialogs follow the Mac's own text size settings.
+- The text, buttons, pop-up menus, date fields and switches in every view, in the sidebar and in the details panel grow with the size you choose.
+- The toolbar, menus once they open, and dialogs follow the Mac's own text size settings.
 
 **Turn it on:** In PandoPM, choose View \> Larger Text (Command-plus). View \> Actual Size (Command-0) goes back to the default.
 
