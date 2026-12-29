@@ -2,7 +2,7 @@
 title: PandoPM accessibility
 ---
 
-<!-- BEGIN generated accessibility sha256=c39b4b34779940dc7ff7a907dc2b43705a8ca64aa61b2d55acff4393290ade37 (made from PandoPM's accessibility text; do not edit by hand) -->
+<!-- BEGIN generated accessibility sha256=48fbc66cfd1cb237fc3a1a65732afa793c6a31a559f99c9ceb05e20035b11605 (made from PandoPM's accessibility text; do not edit by hand) -->
 # Accessibility in PandoPM
 
 _Updated 2026-12-28 for PandoPM 1.2._
@@ -91,8 +91,8 @@ Apple's App Store shows which of these nine features an app supports. Apple expl
 **In PandoPM**
 
 - PandoPM has five text sizes. The largest is twice the default size.
-- All the text PandoPM draws grows with the size you choose: every view, the toolbar, the sidebar, the details panel, Settings and PandoPM's own windows and boxes, with their buttons, pop-up menus, date fields and switches.
-- What macOS draws for PandoPM follows the Mac's own text size settings: menus once they open, alerts, file panels, the widget and Finder previews. A printed or copied status report keeps a document's usual size.
+- All the text PandoPM draws grows with the size you choose: every view, the sidebar, the details panel, Settings and PandoPM's own windows and boxes, with their buttons, pop-up menus, date fields and switches.
+- What macOS draws for PandoPM follows the Mac's own text size settings: the window's toolbar, menus once they open, alerts, file panels, the widget and Finder previews. A printed or copied status report keeps a document's usual size.
 
 **Turn it on:** In PandoPM, choose View \> Larger Text (Command-plus). View \> Actual Size (Command-0) goes back to the default.
 
